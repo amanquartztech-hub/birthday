@@ -128,5 +128,18 @@ img {
     position: absolute;
     padding-top: 250px;
 }
+h1 {
+    white-space: normal;         /* allows wrapping */
+    word-wrap: break-word;       /* breaks long words */
+    overflow-wrap: break-word;   /* modern version */
+    max-width: 100%;             /* never exceed screen width */
+    font-size: 1.4rem;           /* adjust as needed */
+    line-height: 1.4;
+}
+@media (max-width: 600px) {
+    h1 {
+        font-size: 1.2rem;       /* slightly smaller on mobile */
+    }
+}
 
 /*Developer: Aman Vishwakarma, Designed for my best friend*/
